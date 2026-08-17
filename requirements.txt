@@ -1,0 +1,6 @@
+pyttsx3
+numpy
+scipy
+sounddevice
+faster-whisper
+colorama
